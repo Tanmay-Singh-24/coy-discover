@@ -4,6 +4,8 @@ A swipe-based **Discover** tab for Coy, built as a standalone Next.js app. The t
 
 Coy's promise is that nobody finds out you like them unless they like you back. Most of the design choices below follow from that.
 
+Part A of the assignment (notes from using Coy, and two suggested features) is in [docs/PART_A.md](docs/PART_A.md).
+
 ## Run it
 
 Requires **Node 22.13+** (the app uses Node's built-in `node:sqlite`, so there are no native modules to compile).
